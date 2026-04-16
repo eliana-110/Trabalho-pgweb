@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #eef2f7;
+}
+
+header {
+  background: #1e3a5f;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+section {
+  padding: 20px;
+}
+
+/* FLEXBOX NOS CARDS */
+#lista-formacao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.card {
+  flex: 1 1 250px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #1e3a5f;
+  color: white;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #lista-formacao {
+    flex-direction: column;
+  }
+}
+/* destaque do menu ativo */
+nav a.ativo {
+  border-bottom: 2px solid yellow;
+}
+
+/* botão */
+button {
+  padding: 10px;
+  border: none;
+  background: #1e3a5f;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #16324a;
+}
